@@ -51,6 +51,3 @@ Open `OS_Chat_System.pro` in Qt Creator to build the GUI with qmake instead.
 
 For Shared Memory, open two application instances on the same computer, select Shared Memory in both, and connect.
 
-## Submission files
-
-The integrated source repository contains code and build instructions. The course report, student IDs, screenshots, portable executables, and demonstration videos are kept separately.
