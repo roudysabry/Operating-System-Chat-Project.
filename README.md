@@ -24,14 +24,14 @@ The root-level CMake project is the consolidated build entry point.
 ## Requirements
 
 - Windows
-- C++17 compiler compatible with Qt 6
+- Qt 6 MinGW kit and its matching C++17 compiler
 - Qt 6 Widgets
 - CMake and Ninja
 - Winsock2 (linked by CMake on Windows)
 
 ## Build and run
 
-Run `build_and_test.bat` from the repository root. It configures and builds the GUI and test targets, creates `dist/` when needed, copies the executables there, runs CTest, and launches the GUI.
+Add CMake, Ninja, the matching MinGW compiler, and the Qt 6 MinGW bin directory (containing `windeployqt.exe`) to PATH. Run `build_and_test.bat` from the repository root. It builds the GUI and tests, runs CTest, deploys the Qt runtime to `dist/`, and launches the GUI. Use `build_and_test.bat --no-launch` to skip launching the GUI.
 
 Alternatively, from a terminal that can locate Qt 6:
 
